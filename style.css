@@ -1,0 +1,203 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #fffaf0;
+    color: #333;
+}
+
+header {
+    background-color: #263b2b;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1 {
+    font-size: 36px;
+    letter-spacing: 3px;
+}
+
+header p {
+    margin-top: 8px;
+    color: #e6c98b;
+}
+
+nav {
+    background-color: #d5a85b;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: #263b2b;
+    text-decoration: none;
+    margin: 0 20px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: white;
+}
+
+.hero {
+    min-height: 400px;
+    background: linear-gradient(
+        rgba(0,0,0,0.5),
+        rgba(0,0,0,0.5)
+    ), url("https://images.unsplash.com/photo-1517248135467-4c7edcad34c4");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    padding: 30px;
+}
+
+.hero h2 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #d5a85b;
+    color: #263b2b;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.intro {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.intro h2 {
+    color: #263b2b;
+    margin-bottom: 15px;
+    font-size: 30px;
+}
+
+.intro p {
+    max-width: 750px;
+    margin: auto;
+    line-height: 1.8;
+}
+
+.features {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    padding: 30px;
+    text-align: center;
+    flex-wrap: wrap;
+}
+
+.features div {
+    background-color: white;
+    padding: 30px;
+    width: 250px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px #ddd;
+}
+
+.features h3 {
+    color: #263b2b;
+    margin-bottom: 12px;
+}
+
+footer {
+    background-color: #263b2b;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+/* Menu and administration pages */
+
+.page-title {
+    text-align: center;
+    padding: 35px 15px;
+    color: #263b2b;
+}
+
+.menu-container,
+.team-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    padding: 25px;
+}
+
+.menu-item,
+.team-member {
+    background: white;
+    width: 250px;
+    padding: 20px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px #ddd;
+}
+
+.menu-item img,
+.team-member img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.menu-item h3,
+.team-member h3 {
+    color: #263b2b;
+    margin: 12px 0;
+}
+
+.price {
+    color: #a36b20;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+/* Contact page */
+
+.contact-box {
+    max-width: 650px;
+    margin: 30px auto;
+    background: white;
+    padding: 35px;
+    line-height: 2;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px #ddd;
+}
+
+.contact-box h2 {
+    color: #263b2b;
+    margin-bottom: 15px;
+}
+
+@media (max-width: 600px) {
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+
+    .hero h2 {
+        font-size: 30px;
+    }
+}
